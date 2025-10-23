@@ -1831,3 +1831,50 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.10.23-09.23.12:564][823]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 392.867462
 [2025.10.23-09.23.13:565][826]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2025.10.23-09.23.13:565][826]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 393.529816, Update Interval: 347.083344
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: ================================================
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Total job queries 11,644, among them cache hits 2 (0.02%), DDC hits 0 (0.00%), Duplicates 2,681 (23.02%)
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Tracking 8,961 distinct input hashes that result in 8,469 distinct outputs (94.51%)
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: RAM used: 6.36 MiB of 819.20 MiB budget. Usage: 0.78%
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Shaders Compiled: 8,961
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Jobs assigned 8,961, completed 8,961 (100%)
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Average time worker was idle: 0.94 s
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Time job spent in pending queue: average 282.02 s, longest 594.48 s
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Job execution time: average 6.19 s, max 84.58 s
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Job life time (pending + execution): average 288.21 s, max 595.43
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Shader code size: average 14.294 KiB, min 1.16 KiB, max 330.166 KiB
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 640.58 s
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.11%
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Jobs were issued in 983 batches (only local compilation was used), average 9.12 jobs/batch
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Average processing rate: 13.99 jobs/sec
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Total thread time: 5,592.251 s
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Total thread preprocess time: 132.024 s
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Percentage time preprocessing: 2.36%
+[2025.10.23-09.26.31:973][636]LogShaderCompilers: Display: Effective parallelization: 8.73 (times faster than compiling all shaders on one thread). Compare with number of workers: 8
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                                          FTSRRejectShadingCS (compiled   27 times, average 21.57 sec, max 68.52 sec, min 1.76 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                                               FPathTracingRG (compiled    1 times, average 16.65 sec, max 16.65 sec, min 16.65 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                                   FSSDTemporalAccumulationCS (compiled   10 times, average 9.02 sec, max 10.59 sec, min 5.52 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                                          FClusteredShadingPS (compiled   32 times, average 3.93 sec, max 8.09 sec, min 1.44 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                                    FShadingFurnaceTestPassPS (compiled    1 times, average 3.37 sec, max 3.37 sec, min 3.37 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                                             FDeferredLightPS - 12.89% of total time (compiled  454 times, average 1.59 sec, max 2.56 sec, min 1.14 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                                          FTSRRejectShadingCS - 10.41% of total time (compiled   27 times, average 21.57 sec, max 68.52 sec, min 1.76 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 10.09% of total time (compiled  260 times, average 2.17 sec, max 4.99 sec, min 0.00 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                              FVolumetricFogLightScatteringCS - 6.03% of total time (compiled  480 times, average 0.70 sec, max 4.33 sec, min 0.23 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display:                           FRenderVolumetricCloudRenderViewCS - 3.80% of total time (compiled   68 times, average 3.12 sec, max 4.68 sec, min 1.88 sec)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: === Material stats ===
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: Materials Cooked:        0
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: Materials Translated:    136
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: Material Total Translate Time: 0.16 s
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: Material Translation Only: 0.05 s (33%)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2025.10.23-09.26.31:974][636]LogShaderCompilers: Display: ================================================
+[2025.10.23-09.29.02:755][713]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 742.931396
+[2025.10.23-09.29.03:038][747]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.10.23-09.29.03:038][747]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 743.206421, Update Interval: 311.607422
+[2025.10.23-09.34.21:135][556]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1061.229614
+[2025.10.23-09.34.22:134][559]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.10.23-09.34.22:134][559]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1061.895020, Update Interval: 303.257538
