@@ -1583,3 +1583,207 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.10.23-09.17.20:355][  0]LogMeshUtilities: Finished distance field build in 1.3s - 49x49x49 sparse distance field, 0.2Mb total, 0.0Mb always loaded, 92% occupied, 4 triangles, EditorCube
 [2025.10.23-09.17.20:573][  0]LogMeshUtilities: Finished distance field build in 1.5s - 126x126x7 sparse distance field, 0.2Mb total, 0.0Mb always loaded, 100% occupied, 682 triangles, PlanarReflectionPlane
 [2025.10.23-09.17.20:951][  0]LogMeshUtilities: Finished distance field build in 1.8s - 63x63x63 sparse distance field, 0.4Mb total, 0.0Mb always loaded, 84% occupied, 1322 triangles, EditorSphere
+[2025.10.23-09.17.22:386][  0]LogMeshUtilities: Finished distance field build in 3.3s - 126x126x126 sparse distance field, 1.9Mb total, 0.1Mb always loaded, 52% occupied, 1322 triangles, EditorSkySphere
+[2025.10.23-09.17.22:617][  0]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.10.23-09.17.22:618][  0]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/StarterContent/Architecture/Floor_400x400] ([1] browsable assets)...
+[2025.10.23-09.17.22:619][  0]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_0
+[2025.10.23-09.17.22:631][  0]LogNNEDenoiser: ApplySettings: bDenoiserEnabled 1
+[2025.10.23-09.17.22:833][  0]LogNNEDenoiser: Loaded input mapping from NNEDIM_ColorAlbedoNormal_Alpha
+[2025.10.23-09.17.22:834][  0]LogNNEDenoiser: Loaded output mapping from NNEDOM_Output_Alpha
+[2025.10.23-09.17.22:834][  0]LogNNEDenoiser: Try create model instance with runtime NNERuntimeORTDml on RDG...
+[2025.10.23-09.17.22:894][  0]LogNNEDenoiser: Display: Created model instance with runtime NNERuntimeORTDml on RDG
+[2025.10.23-09.17.22:894][  0]LogNNEDenoiser: Create denoiser from asset /NNEDenoiser/NNED_Oidn2-3_Balanced_Alpha.NNED_Oidn2-3_Balanced_Alpha...
+[2025.10.23-09.17.22:895][  0]LogNNEDenoiser: Loaded input mapping from NNEDTIM_ColorAlbedoNormal_Alpha
+[2025.10.23-09.17.22:895][  0]LogNNEDenoiser: Loaded output mapping from NNEDTOM_Output_Alpha
+[2025.10.23-09.17.22:895][  0]LogNNEDenoiser: Try create model instance with runtime NNERuntimeORTDml on RDG...
+[2025.10.23-09.17.22:940][  0]LogNNEDenoiser: Display: Created model instance with runtime NNERuntimeORTDml on RDG
+[2025.10.23-09.17.22:940][  0]LogNNEDenoiser: Create temporal denoiser from asset /NNEDenoiser/NNEDT_Oidn2-3_Balanced_Alpha.NNEDT_Oidn2-3_Balanced_Alpha...
+[2025.10.23-09.17.23:341][  0]LogD3D12RHI: Waited for PSO creation for 100.000000ms
+[2025.10.23-09.17.23:498][  0]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/StarterContent/Architecture/Floor_400x400.Floor_400x400]
+[2025.10.23-09.17.23:498][  0]OBJ SavePackage: Finished generating thumbnails for package [/Game/StarterContent/Architecture/Floor_400x400]
+[2025.10.23-09.17.23:498][  0]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/StarterContent/Architecture/Floor_400x400" FILE="../../../../../gamedesign-2504732/level_design/Content/StarterContent/Architecture/Floor_400x400.uasset" SILENT=true
+[2025.10.23-09.17.23:502][  0]LogSavePackage: Moving output files for package: /Game/StarterContent/Architecture/Floor_400x400
+[2025.10.23-09.17.23:595][  0]LogSavePackage: Moving '../../../../../gamedesign-2504732/level_design/Saved/Floor_400x400B852C6E94F29372CF95AB1B3F611965B.tmp' to '../../../../../gamedesign-2504732/level_design/Content/StarterContent/Architecture/Floor_400x400.uasset'
+[2025.10.23-09.17.23:717][  0]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.09 sec
+[2025.10.23-09.17.23:717][  0]LogFeaturePack: Inserted 1 feature packs
+[2025.10.23-09.17.23:772][  0]Cmd: MAP LOAD FILE="../../../../../gamedesign-2504732/level_design/Content/FirstPerson/Maps/FirstPersonMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.10.23-09.17.23:775][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2025.10.23-09.17.23:775][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.10.23-09.17.23:787][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.10.23-09.17.23:789][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2025.10.23-09.17.24:180][  0]LogTexture: Display: Building textures: /Game/FirstPersonArms/Character/Materials/Functions/CA_Mannequin.CA_Mannequin (RGBA16F, 64x64 x1x1x1) (Required Memory Estimate: 1.177074 MB), EncodeSpeed: Fast
+[2025.10.23-09.17.24:212][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'FirstPersonMap'.
+[2025.10.23-09.17.24:212][  0]LogChaosDD: Creating Chaos Debug Draw Scene for world FirstPersonMap
+[2025.10.23-09.17.24:215][  0]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.10.23-09.17.24:215][  0]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.10.23-09.17.24:215][  0]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap, World Type = Editor, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.10.23-09.17.24:310][  0]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.8.dll
+[2025.10.23-09.17.24:760][  0]LogStaticMesh: Display: Building static mesh SM_Cube (Required Memory Estimate: 0.026302 MB)...
+[2025.10.23-09.17.24:785][  0]LogWorldPartition: Display: WorldPartition initialize took 569.897 ms
+[2025.10.23-09.17.24:804][  0]LogSkeletalMesh: Display: Waiting for skinned assets to be ready 0/1 (SK_FPGun) ...
+[2025.10.23-09.17.24:978][  0]LogStaticMesh: Built static mesh [0.22s] /Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube
+[2025.10.23-09.17.24:978][  0]LogStaticMesh: Display: Building static mesh SM_QuarterCylinder (Required Memory Estimate: 0.061604 MB)...
+[2025.10.23-09.17.24:978][  0]LogStaticMesh: Display: Building static mesh SM_Ramp (Required Memory Estimate: 0.020414 MB)...
+[2025.10.23-09.17.24:979][  0]LogStaticMesh: Display: Building static mesh SM_ChamferCube (Required Memory Estimate: 0.297096 MB)...
+[2025.10.23-09.17.24:981][  0]LogStaticMesh: Display: Building static mesh FirstPersonProjectileMesh (Required Memory Estimate: 0.756426 MB)...
+[2025.10.23-09.17.24:982][  0]LogStaticMesh: Built static mesh [0.15s] /Game/LevelPrototyping/Meshes/SM_Ramp.SM_Ramp
+[2025.10.23-09.17.24:984][  0]LogStaticMesh: Built static mesh [0.23s] /Game/LevelPrototyping/Meshes/SM_QuarterCylinder.SM_QuarterCylinder
+[2025.10.23-09.17.24:987][  0]LogStaticMesh: Built static mesh [0.15s] /Game/LevelPrototyping/Meshes/SM_ChamferCube.SM_ChamferCube
+[2025.10.23-09.17.24:990][  0]LogStaticMesh: Built static mesh [0.01s] /Game/FPWeapon/Mesh/FirstPersonProjectileMesh.FirstPersonProjectileMesh
+[2025.10.23-09.17.24:996][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.10.23-09.17.25:013][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2025.10.23-09.17.25:014][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.10.23-09.17.25:015][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 1.139ms to complete.
+[2025.10.23-09.17.25:025][  0]LogUnrealEdMisc: Total Editor Startup Time, took 655.459
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: ================================================
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Total job queries 11,495, among them cache hits 1 (0.01%), DDC hits 0 (0.00%), Duplicates 2,679 (23.31%)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Tracking 8,815 distinct input hashes that result in 8,331 distinct outputs (94.51%)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: RAM used: 6.30 MiB of 819.20 MiB budget. Usage: 0.77%
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Shaders Compiled: 8,805
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Jobs assigned 8,814, completed 8,805 (99.90%)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Average time worker was idle: 0.50 s
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Time job spent in pending queue: average 286.61 s, longest 594.48 s
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Job execution time: average 6.08 s, max 84.58 s
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Job life time (pending + execution): average 292.98 s, max 595.43
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Shader code size: average 14.197 KiB, min 1.16 KiB, max 330.166 KiB
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 599.38 s
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.11%
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Jobs were issued in 909 batches (only local compilation was used), average 9.70 jobs/batch
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Average processing rate: 14.69 jobs/sec
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Total thread time: 5,279.903 s
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Total thread preprocess time: 128.337 s
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Percentage time preprocessing: 2.43%
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Effective parallelization: 8.81 (times faster than compiling all shaders on one thread). Compare with number of workers: 8
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                          FTSRRejectShadingCS (compiled   27 times, average 21.57 sec, max 68.52 sec, min 1.76 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                               FPathTracingRG (compiled    1 times, average 16.65 sec, max 16.65 sec, min 16.65 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                   FSSDTemporalAccumulationCS (compiled   10 times, average 9.02 sec, max 10.59 sec, min 5.52 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                          FClusteredShadingPS (compiled   32 times, average 3.93 sec, max 8.09 sec, min 1.44 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                    FShadingFurnaceTestPassPS (compiled    1 times, average 3.37 sec, max 3.37 sec, min 3.37 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                             FDeferredLightPS - 13.65% of total time (compiled  454 times, average 1.59 sec, max 2.56 sec, min 1.14 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                          FTSRRejectShadingCS - 11.03% of total time (compiled   27 times, average 21.57 sec, max 68.52 sec, min 1.76 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 10.68% of total time (compiled  260 times, average 2.17 sec, max 4.99 sec, min 0.00 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                              FVolumetricFogLightScatteringCS - 6.38% of total time (compiled  480 times, average 0.70 sec, max 4.33 sec, min 0.23 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display:                                                FOcclusionRGS - 3.96% of total time (compiled  192 times, average 1.09 sec, max 5.18 sec, min 0.54 sec)
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: === Material stats ===
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Materials Cooked:        0
+[2025.10.23-09.17.25:027][  0]LogShaderCompilers: Display: Materials Translated:    135
+[2025.10.23-09.17.25:029][  0]LogShaderCompilers: Display: Material Total Translate Time: 0.16 s
+[2025.10.23-09.17.25:029][  0]LogShaderCompilers: Display: Material Translation Only: 0.05 s (33%)
+[2025.10.23-09.17.25:029][  0]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2025.10.23-09.17.25:029][  0]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2025.10.23-09.17.25:029][  0]LogShaderCompilers: Display: ================================================
+[2025.10.23-09.17.25:187][  0]LogActorFactory: Loading ActorFactory Class /Script/Engine.LevelInstance
+[2025.10.23-09.17.25:573][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.10.23-09.17.25:638][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.10.23-09.17.25:705][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.10.23-09.17.25:761][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.10.23-09.17.26:125][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:125][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/StarterContent.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:125][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:126][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_FirstPerson.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:126][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:126][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_FirstPersonBP.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:126][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:126][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_HandheldARBP.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:127][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:127][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_ThirdPerson.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:127][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:127][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_ThirdPersonBP.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:128][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:128][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_TopDown.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:128][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:128][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_TopDownBP.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:128][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:128][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_VehicleAdvBP.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:128][  0]LogPakFile: Initializing PakPlatformFile
+[2025.10.23-09.17.26:128][  0]LogPakFile: Display: Mounted Pak file 'D:/Unreal engine zip/UE_5.5/FeaturePacks/TP_VirtualRealityBP.upack', mount point: 'root:/'
+[2025.10.23-09.17.26:244][  0]LogSlate: Took 0.000143 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2025.10.23-09.17.26:331][  0]LogSlate: Took 0.085304 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2025.10.23-09.17.26:543][  0]LogSlate: Took 0.211036 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2025.10.23-09.17.27:649][  0]LogPSOHitching: Encountered 50 PSO creation hitches so far (18 graphics, 32 compute). 0 of them were precached.
+[2025.10.23-09.17.27:763][  0]LogD3D12RHI: Creating RTPSO with 21 shaders (0 cached, 21 new) took 876.40 ms. Compile time 847.62 ms, link time 28.63 ms.
+[2025.10.23-09.17.28:149][  0]LogPSOHitching: Encountered 100 PSO creation hitches so far (28 graphics, 72 compute). 0 of them were precached.
+[2025.10.23-09.17.29:067][  0]LogStall: Startup...
+[2025.10.23-09.17.29:070][  0]LogStall: Startup complete.
+[2025.10.23-09.17.29:102][  0]LogLoad: (Engine Initialization) Total time: 659.53 seconds
+[2025.10.23-09.17.31:167][  0]LogSlate: Took 0.000196 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2025.10.23-09.17.31:399][  0]LogContentValidation: Display: Starting to validate 1 assets
+[2025.10.23-09.17.31:399][  0]LogContentValidation: Enabled validators:
+[2025.10.23-09.17.31:399][  0]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.10.23-09.17.31:399][  0]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.10.23-09.17.31:399][  0]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.10.23-09.17.31:399][  0]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.10.23-09.17.31:399][  0]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.10.23-09.17.31:399][  0]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.10.23-09.17.31:399][  0]AssetCheck: /Game/StarterContent/Architecture/Floor_400x400 Validating asset
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: ================================================
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Total job queries 11,622, among them cache hits 1 (0.01%), DDC hits 0 (0.00%), Duplicates 2,681 (23.07%)
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Tracking 8,940 distinct input hashes that result in 8,358 distinct outputs (93.49%)
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: RAM used: 6.31 MiB of 819.20 MiB budget. Usage: 0.77%
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Shaders Compiled: 8,843
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Jobs assigned 8,914, completed 8,843 (99.20%)
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Average time worker was idle: 0.49 s
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Time job spent in pending queue: average 283.42 s, longest 594.48 s
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Job execution time: average 6.06 s, max 84.58 s
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Job life time (pending + execution): average 291.74 s, max 595.43
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Shader code size: average 14.163 KiB, min 1.16 KiB, max 330.166 KiB
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 606.94 s
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.11%
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Jobs were issued in 947 batches (only local compilation was used), average 9.41 jobs/batch
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Average processing rate: 14.57 jobs/sec
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Total thread time: 5,316.832 s
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Total thread preprocess time: 129.169 s
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Percentage time preprocessing: 2.43%
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Effective parallelization: 8.76 (times faster than compiling all shaders on one thread). Compare with number of workers: 8
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display:                                          FTSRRejectShadingCS (compiled   27 times, average 21.57 sec, max 68.52 sec, min 1.76 sec)
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display:                                               FPathTracingRG (compiled    1 times, average 16.65 sec, max 16.65 sec, min 16.65 sec)
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display:                                   FSSDTemporalAccumulationCS (compiled   10 times, average 9.02 sec, max 10.59 sec, min 5.52 sec)
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display:                                          FClusteredShadingPS (compiled   32 times, average 3.93 sec, max 8.09 sec, min 1.44 sec)
+[2025.10.23-09.17.31:420][  0]LogShaderCompilers: Display:                                    FShadingFurnaceTestPassPS (compiled    1 times, average 3.37 sec, max 3.37 sec, min 3.37 sec)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display:                                             FDeferredLightPS - 13.56% of total time (compiled  454 times, average 1.59 sec, max 2.56 sec, min 1.14 sec)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display:                                          FTSRRejectShadingCS - 10.95% of total time (compiled   27 times, average 21.57 sec, max 68.52 sec, min 1.76 sec)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 10.61% of total time (compiled  260 times, average 2.17 sec, max 4.99 sec, min 0.00 sec)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display:                              FVolumetricFogLightScatteringCS - 6.34% of total time (compiled  480 times, average 0.70 sec, max 4.33 sec, min 0.23 sec)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display:                                                FOcclusionRGS - 3.93% of total time (compiled  192 times, average 1.09 sec, max 5.18 sec, min 0.54 sec)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: === Material stats ===
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: Materials Cooked:        0
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: Materials Translated:    136
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: Material Total Translate Time: 0.16 s
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: Material Translation Only: 0.05 s (33%)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2025.10.23-09.17.31:421][  0]LogShaderCompilers: Display: ================================================
+[2025.10.23-09.17.32:871][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2025.10.23-09.17.32:871][  0]LogCsvProfiler: Display: Metadata set : streamingpoolsizemb="1000"
+[2025.10.23-09.17.33:780][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.10.23-09.17.33:782][  0]LogFab: Error: Login failed - error code: EOS_InvalidAuth
+[2025.10.23-09.17.33:782][  0]LogFab: Display: Logging in using exchange code
+[2025.10.23-09.17.33:782][  0]LogFab: Display: Reading exchange code from commandline
+[2025.10.23-09.17.33:782][  0]LogEOSSDK: Error: LogEOSAuth: Invalid parameter EOS_Auth_Credentials.Token reason: must not be null or empty
+[2025.10.23-09.17.33:782][  0]LogPython: Display: Running start-up script D:/Unreal engine zip/UE_5.5/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... started...
+[2025.10.23-09.17.33:833][  0]LogPython: registering <class 'ControlRigWorkflows.workflow_deformation_rig_preset.provider'>
+
+[2025.10.23-09.17.34:342][  0]LogPython: Display: Running start-up script D:/Unreal engine zip/UE_5.5/Engine/Plugins/Animation/ControlRig/Content/Python/init_unreal.py... took 558.948 ms
+[2025.10.23-09.17.34:751][  1]LogAssetRegistry: AssetRegistryGather time 4.8381s: AssetDataDiscovery 0.2893s, AssetDataGather 4.4278s, StoreResults 0.1210s. Wall time 659.9840s.
+	NumCachedDirectories 0. NumUncachedDirectories 1637. NumCachedFiles 0. NumUncachedFiles 7909.
+	BackgroundTickInterruptions 0.
+[2025.10.23-09.17.34:806][  1]LogSourceControl: Uncontrolled asset enumeration started...
+[2025.10.23-09.17.34:806][  1]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000000 seconds (updated 0 objects)
+[2025.10.23-09.17.35:040][  1]LogSourceControl: Uncontrolled asset enumeration finished in 0.234692 seconds (Found 7617 uncontrolled assets)
+[2025.10.23-09.17.35:593][  1]LogFab: Error: Login failed - error code: EOS_InvalidParameters
+[2025.10.23-09.17.38:472][  2]LogEOSSDK: LogEOS: SDK Config Platform Update Request Successful, Time: 56.075104
+[2025.10.23-09.17.38:473][  2]LogEOSSDK: LogEOSAnalytics: EOS SDK Analytics disabled for route [1].
+[2025.10.23-09.17.38:475][  2]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 58.952057
+[2025.10.23-09.17.38:648][  3]LogPSOHitching: Encountered 150 PSO creation hitches so far (54 graphics, 96 compute). 0 of them were precached.
+[2025.10.23-09.17.39:314][ 34]LogEOSSDK: LogEOSAnalytics: Start Session (User: ...)
+[2025.10.23-09.17.39:563][ 64]LogEOSSDK: LogEOS: SDK Config Product Update Request Successful, Time: 60.033550
+[2025.10.23-09.17.39:567][ 64]LogEOSSDK: LogEOS: SDK Config Data - Watermark: 1237667838
+[2025.10.23-09.17.39:567][ 64]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 60.033550, Update Interval: 332.174438
